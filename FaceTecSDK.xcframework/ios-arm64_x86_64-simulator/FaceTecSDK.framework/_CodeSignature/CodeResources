@@ -6,23 +6,19 @@
 	<dict>
 		<key>Headers/FaceTecPublicApi.h</key>
 		<data>
-		tfvcbnfj9uWlmSwimi9pEfulnUA=
+		E62HQHzk1U0j1unGZxhx2G5I0b4=
 		</data>
 		<key>Headers/FaceTecPublicStringKeys.h</key>
 		<data>
-		J1nR6VvS45WW5ssTMmPAFD1FTjI=
+		swfEdxZPxJMo/zmN3qEi7tOGdTs=
 		</data>
 		<key>Headers/FaceTecSDK.h</key>
 		<data>
-		dal2cYKAotiCt/qNrYvE2wYfRZY=
-		</data>
-		<key>Headers/FaceTecShadow.h</key>
-		<data>
-		INgSZZEwQJA28S9NA3CprqZuLoc=
+		JeIjaPESffWvy5ie4QT25+9H8Mw=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Upgvp9lO9/Igh3vI2Rxd0e0uTM0=
+		84bgVSKjpJTZw1gyTktpQSlGi9c=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -35,28 +31,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			82+RRTk8LDJ8awxTRLfxaC5oDkY3Ns9OzUDlhkljRjQ=
+			HmPZQ9qMtbRTYPfugIf+rLw88R1t5J8vaZsZ8mVVx0A=
 			</data>
 		</dict>
 		<key>Headers/FaceTecPublicStringKeys.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P5Xbr+aTxP5Sj/+/qmw51ukrtHnDxx33MXpnU1l3UGE=
+			9IVCeTYz2vB6eoDf+DX2lmpQ7rK+920iIIk/m4kkCUo=
 			</data>
 		</dict>
 		<key>Headers/FaceTecSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h1tZT8EzC2hD08pEEtLt96DBjckPjljW3xpQwiBNBwg=
-			</data>
-		</dict>
-		<key>Headers/FaceTecShadow.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			8W1/+yse37cBZ41QWrM/hc/59n7vNlqytFkoUL6YGYg=
+			Ibte2KAl35oMhi6DQucqH33FcJTzAontEXiKeIE3Tas=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

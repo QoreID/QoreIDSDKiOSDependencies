@@ -1,3 +1,10 @@
+//
+//  FaceTecSDK.h
+//  FaceTecSDK
+//
+//  Copyright © 2020 FaceTec. All rights reserved.
+//
+
 #import <UIKit/UIKit.h>
 
 //! Project version number for FaceTecSDK.
